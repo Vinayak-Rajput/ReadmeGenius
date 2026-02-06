@@ -1,0 +1,5 @@
+{
+  "name": "ReadmeGenius",
+  "description": "A smart documentation generator that transforms unstructured notes and project details into professional README.md files using Gemini AI.",
+  "requestFramePermissions": []
+}
